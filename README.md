@@ -6,6 +6,7 @@ Poniżej znajdzie się PIN out kontrolera VCU STM32G473VCT6
 | PA12   | 73   | usb d plus |
 | PA13   | 74   | SWDIO (programator) |
 | PA14   | 75    | SWCLK (programator) |
+| PB3 | 90 | SWO (programator) |
 | PB8 | 95 | |
 | PB9 | 96 | |
 | PB11 | 50 | |
@@ -33,6 +34,8 @@ Poniżej znajdzie się PIN out kontrolera VCU STM32G473VCT6
 | PE11 | 42 | |
 | PE12 | 43 | |
 | PE14 | 45 | |
-tbc...
-
+| PF2 | 19 | |
+| PF9 | 10 | |
+| PF10 | 11 | |
+| PG10-NRST | 11 | NRST (programator) |
 
