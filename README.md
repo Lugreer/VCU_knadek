@@ -56,7 +56,6 @@ Poniżej znajdzie się PIN out kontrolera VCU STM32G473VCT6
 | PIN | nr | funkcja użyta/zastosowanie |
 |-----|----|----------------------------|
 | PE2 | 1 | |
-| PE3 | 2 | |
 | PE10 | 41 | |
 | PE11 | 42 | |
 | PE12 | 43 | |
@@ -68,7 +67,6 @@ Poniżej znajdzie się PIN out kontrolera VCU STM32G473VCT6
 |-----|----|----------------------------|
 | PF2 | 19 | |
 | PF9 | 10 | |
-| PF10 | 11 | |
 
 ## Pozostałe
 
