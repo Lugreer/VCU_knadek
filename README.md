@@ -9,12 +9,14 @@ Poniżej znajdzie się PIN out kontrolera VCU STM32G473VCT6
 | PA2 | 22 | HS5_PRAD (pomiar) |
 | PA3 | 25 | HS3_IN |
 | PA4 | 26 | HS3_CSDIS (wlacz/wylacz pomiar) |
-| PA8 | 69 | HS5_PRAD (pomiar) |
-| PA9 | 70 | HS5_PRAD (pomiar) |
+| PA8 | 69 | HS4_IN |
+| PA9 | 70 | HS4_CSDIS (wlacz/wylacz pomiar) |
+| PA10 | 71 | HS5_IN |
 | PA11 | 72 | USB D- |
 | PA12 | 73 | USB D+ |
 | PA13 | 74 | SWDIO (programator) |
 | PA14 | 75 | SWCLK (programator) |
+| PA15 | 78 | HS5_CSDIS (wlacz/wylacz pomiar) |
 
 ## Port B
 
