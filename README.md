@@ -7,6 +7,10 @@ Poniżej znajdzie się PIN out kontrolera VCU STM32G473VCT6
 | PA0 | 20 | HS3_PRAD (pomiar) |
 | PA1 | 21 | HS4_PRAD (pomiar) |
 | PA2 | 22 | HS5_PRAD (pomiar) |
+| PA3 | 25 | HS3_IN |
+| PA4 | 26 | HS3_CSDIS (wlacz/wylacz pomiar) |
+| PA8 | 69 | HS5_PRAD (pomiar) |
+| PA9 | 70 | HS5_PRAD (pomiar) |
 | PA11 | 72 | USB D- |
 | PA12 | 73 | USB D+ |
 | PA13 | 74 | SWDIO (programator) |
@@ -34,7 +38,11 @@ Poniżej znajdzie się PIN out kontrolera VCU STM32G473VCT6
 | PC2 | 17 | |
 | PC3 | 18 | |
 | PC4 | 30 | |
-| PC12 | 81 | |
+| PC6 | 65 | HS1_IN |
+| PC7 | 66 | HS1_CSDIS (wlacz/wylacz pomiar) |
+| PC8 | 67 | HS2_IN |
+| PC9 | 68 | HS2_CSDIS (wlacz/wylacz pomiar) |
+| PC12 | 66 | |
 
 ## Port D
 
@@ -42,12 +50,12 @@ Poniżej znajdzie się PIN out kontrolera VCU STM32G473VCT6
 |-----|----|----------------------------|
 | PD0 | 82 | |
 | PD1 | 83 | |
-| PD2 | 84 | |
-| PD3 | 85 | |
-| PD4 | 86 | |
-| PD5 | 87 | |
-| PD6 | 88 | |
-| PD7 | 89 | |
+| PD2 | 84 | | BIEG D
+| PD3 | 85 | | BIEG N
+| PD4 | 86 | | BIEG R
+| PD5 | 87 | | LED BIEG D
+| PD6 | 88 | | LED BIEG N
+| PD7 | 89 | | LED BIEG R
 | PD8 | 56 | |
 | PD9 | 57 | |
 
