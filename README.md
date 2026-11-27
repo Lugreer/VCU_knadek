@@ -22,6 +22,7 @@ Poniżej znajdzie się PIN out kontrolera VCU STM32G473VCT6
 
 | PIN | nr | funkcja użyta/zastosowanie |
 |-----|----|----------------------------|
+| PB1 | 33 | HS6_PRAD (pomiar) |
 | PB3 | 90 | SWO (programator) |
 | PB8 | 95 | can1 rx |
 | PB9 | 96 | can1 tx |
@@ -58,8 +59,9 @@ Poniżej znajdzie się PIN out kontrolera VCU STM32G473VCT6
 | PD5 | 87 | LED BIEG D | 
 | PD6 | 88 | LED BIEG N | 
 | PD7 | 89 | LED BIEG R | 
-| PD8 | 56 | |
-| PD9 | 57 | |
+| PD12 | 59 | HS6_IN |
+| PD13 | 60 | HS6_CSDIS (wlacz/wylacz pomiar) |
+
 
 ## Port E
 
