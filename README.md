@@ -25,11 +25,11 @@ Poniżej znajdzie się PIN out kontrolera VCU STM32G473VCT6
 | PB3 | 90 | SWO (programator) |
 | PB8 | 95 | can1 rx |
 | PB9 | 96 | can1 tx |
-| PB11 | 50 | |
-| PB12 | 51 | |
-| PB13 | 52 | |
-| PB14 | 53 | |
-| PB15 | 54 | |
+| PB11 | 50 | zapas |
+| PB12 | 51 | zapas |
+| PB13 | 52 | zapas |
+| PB14 | 53 | zapas |
+| PB15 | 54 | zapas |
 
 ## Port C
 
@@ -65,11 +65,13 @@ Poniżej znajdzie się PIN out kontrolera VCU STM32G473VCT6
 
 | PIN | nr | funkcja użyta/zastosowanie |
 |-----|----|----------------------------|
-| PE2 | 1 | |
+| PE2 | 1 | zapas |
+| PE3 | 2 | zapas |
+| PE4 | 3 | zapas |
+| PE5 | 4 | zapas |
+| PE6 | 5 | zapas |
 | PE10 | 41 | pedal 1 analog out 1 |
-| PE11 | 42 | pedal 2 analog out 2|
-| PE12 | 43 | |
-| PE14 | 45 | |
+| PE11 | 42 | pedal 2 analog out 2 |
 
 ## Port F
 
