@@ -1,5 +1,6 @@
-  # VCU_knadek
-Poniżej znajdzie się PIN out kontrolera VCU STM32G473VCT6
+# VCU_knadek
+Poniżej znajduje się pinout kontrolera VCU STM32G473VCT6 (LQFP100).
+
 ## Port A
 
 | PIN | nr | funkcja użyta/zastosowanie |
@@ -24,13 +25,9 @@ Poniżej znajdzie się PIN out kontrolera VCU STM32G473VCT6
 |-----|----|----------------------------|
 | PB1 | 33 | HS6_PRAD (pomiar) |
 | PB3 | 90 | SWO (programator) |
-| PB8 | 95 | can1 rx |
-| PB9 | 96 | can1 tx |
-| PB11 | 50 | zapas |
-| PB12 | 51 | zapas |
-| PB13 | 52 | zapas |
-| PB14 | 53 | zapas |
-| PB15 | 54 | zapas |
+| PB8 | 95 | BOOT0 (pull-down 10 kΩ do GND) |
+| PB12 | 51 | can2 rx (FDCAN2) |
+| PB13 | 52 | can2 tx (FDCAN2) |
 
 ## Port C
 
@@ -40,7 +37,7 @@ Poniżej znajdzie się PIN out kontrolera VCU STM32G473VCT6
 | PC1 | 16 | HS2_PRAD (pomiar) |
 | PC2 | 17 | pedal 2 analog out 1 |
 | PC3 | 18 | pedal 1 analog out 2 |
-| PC4 | 30 | emergency stop przycisk|
+| PC4 | 30 | emergency stop przycisk |
 | PC6 | 65 | HS1_IN |
 | PC7 | 66 | HS1_CSDIS (wlacz/wylacz pomiar) |
 | PC8 | 67 | HS2_IN |
@@ -51,17 +48,20 @@ Poniżej znajdzie się PIN out kontrolera VCU STM32G473VCT6
 
 | PIN | nr | funkcja użyta/zastosowanie |
 |-----|----|----------------------------|
-| PD0 | 82 | can2 rx |
-| PD1 | 83 | can2 tx |
+| PD0 | 82 | can1 rx (FDCAN1) |
+| PD1 | 83 | can1 tx (FDCAN1) |
 | PD2 | 84 | BIEG D |
 | PD3 | 85 | BIEG N |
 | PD4 | 86 | BIEG R |
-| PD5 | 87 | LED BIEG D | 
-| PD6 | 88 | LED BIEG N | 
-| PD7 | 89 | LED BIEG R | 
+| PD5 | 87 | LED BIEG D |
+| PD6 | 88 | LED BIEG N |
+| PD7 | 89 | LED BIEG R |
+| PD8 | 55 | zapas |
+| PD9 | 56 | zapas |
+| PD10 | 57 | zapas |
+| PD11 | 58 | zapas |
 | PD12 | 59 | HS6_IN |
 | PD13 | 60 | HS6_CSDIS (wlacz/wylacz pomiar) |
-
 
 ## Port E
 
@@ -79,10 +79,11 @@ Poniżej znajdzie się PIN out kontrolera VCU STM32G473VCT6
 
 | PIN | nr | funkcja użyta/zastosowanie |
 |-----|----|----------------------------|
-
+| PF0 | 12 | OSC_IN (kwarc HSE) |
+| PF1 | 13 | OSC_OUT (kwarc HSE) |
 
 ## Pozostałe
 
 | PIN | nr | funkcja użyta/zastosowanie |
 |-----|----|----------------------------|
-| PG10-NRST | 11 | NRST (programator) |
+| PG10-NRST | 14 | NRST (programator) |
