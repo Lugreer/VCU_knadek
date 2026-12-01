@@ -45,7 +45,7 @@ Poniżej znajdzie się PIN out kontrolera VCU STM32G473VCT6
 | PC7 | 66 | HS1_CSDIS (wlacz/wylacz pomiar) |
 | PC8 | 67 | HS2_IN |
 | PC9 | 68 | HS2_CSDIS (wlacz/wylacz pomiar) |
-| PC12 | 66 | break switch |
+| PC12 | 81 | brake switch |
 
 ## Port D
 
