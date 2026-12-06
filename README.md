@@ -8,8 +8,6 @@ Poniżej znajduje się pinout kontrolera VCU STM32G473VCT6 (LQFP100).
 | PA0 | 20 | HS3_PRAD (pomiar) |
 | PA1 | 21 | HS4_PRAD (pomiar) |
 | PA2 | 22 | HS5_PRAD (pomiar) |
-| PA3 | 25 | HS3_IN |
-| PA4 | 26 | HS3_CSDIS (wlacz/wylacz pomiar) |
 | PA8 | 69 | HS4_IN |
 | PA9 | 70 | HS4_CSDIS (wlacz/wylacz pomiar) |
 | PA10 | 71 | HS5_IN |
@@ -62,6 +60,8 @@ Poniżej znajduje się pinout kontrolera VCU STM32G473VCT6 (LQFP100).
 | PD11 | 58 | zapas |
 | PD12 | 59 | HS6_IN |
 | PD13 | 60 | HS6_CSDIS (wlacz/wylacz pomiar) |
+| PD14 | 61 | HS3_IN |
+| PD15 | 62 | HS3_CSDIS (wlacz/wylacz pomiar) |
 
 ## Port E
 
