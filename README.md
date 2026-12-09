@@ -8,6 +8,7 @@ Poniżej znajduje się pinout kontrolera VCU STM32G473VCT6 (LQFP100).
 | PA0 | 20 | HS3_PRAD (pomiar) |
 | PA1 | 21 | HS4_PRAD (pomiar) |
 | PA2 | 22 | HS5_PRAD (pomiar) |
+| PA7 | 29 | NTC - pomiar temperatury przetwornica |
 | PA8 | 69 | HS4_IN |
 | PA9 | 70 | HS4_CSDIS (wlacz/wylacz pomiar) |
 | PA10 | 71 | HS5_IN |
@@ -26,6 +27,7 @@ Poniżej znajduje się pinout kontrolera VCU STM32G473VCT6 (LQFP100).
 | PB8 | 95 | BOOT0 (pull-down 10 kΩ do GND) |
 | PB12 | 51 | can2 rx (FDCAN2) |
 | PB13 | 52 | can2 tx (FDCAN2) |
+| PB15 | 54 | NTC - pomiar temperatury przetwornica |
 
 ## Port C
 
